@@ -1,0 +1,675 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8"
+
+#: constantscode.app_description
+msgid ""
+"A simple IDE for generating compilers\n"
+"using JLex and CUP"
+msgstr ""
+"Un senzill IDE per generar compiladors\n"
+"amb JLex i CUP"
+
+#: constantscode.class_files
+msgid "Class files"
+msgstr "Fitxers Class"
+
+#: constantscode.compiler_files
+msgid "Compiler Files"
+msgstr "Fitxers del compilador"
+
+#: constantscode.java_files
+msgid "java Files"
+msgstr "Fitxers java"
+
+#: constantscode.jlex_and_cup_files
+msgid "JLex & CUP Files"
+msgstr "Fitxers JLex/CUP"
+
+#: constantscode.resources
+msgid "Resources"
+msgstr "Recursos"
+
+#: constantscode.rs_about_menu
+msgctxt "constantscode.rs_about_menu"
+msgid "&About"
+msgstr "&Sobre"
+
+#: constantscode.rs_added_to_prj
+msgid ": added to project."
+msgstr ": afegit al projecte."
+
+#: constantscode.rs_add_java_file
+msgctxt "constantscode.rs_add_java_file"
+msgid "Add java file"
+msgstr "Afegir fitxer java"
+
+#: constantscode.rs_add_resource
+msgctxt "constantscode.rs_add_resource"
+msgid "Add Resource"
+msgstr "Afegir recurs"
+
+#: constantscode.rs_add_test_file
+msgctxt "constantscode.rs_add_test_file"
+msgid "Add test file"
+msgstr "Afegir fitxer de prova"
+
+#: constantscode.rs_ask_create_compiler
+msgid "Create compiler?"
+msgstr "Crear el compilador?"
+
+#: constantscode.rs_cancel
+msgctxt "constantscode.rs_cancel"
+msgid "Cancel"
+msgstr "Cancel·lar"
+
+#: constantscode.rs_cancelled_by_user
+msgid "Cancelled by user"
+msgstr "Cancel·lat per l'usuari"
+
+#: constantscode.rs_cant_open_res
+msgid "The file can't be opened. Test the associated aplication."
+msgstr "El fitxer no es pot obrir. Comproba l'associació d'aques tipus a alguna aplicació"
+
+#: constantscode.rs_change_name
+msgid "Change the name or open it using the \"Open Project\" menu."
+msgstr "Canvia el nom o obre'l amb l'opció de menú corresponent."
+
+#: constantscode.rs_class_file
+msgctxt "constantscode.rs_class_file"
+msgid "Class file"
+msgstr "Fitxer .class"
+
+#: constantscode.rs_class_files_created
+msgid "Class files created"
+msgstr "Fitxers .class creats"
+
+#: constantscode.rs_close
+msgctxt "constantscode.rs_close"
+msgid "Close"
+msgstr "Tancar"
+
+#: constantscode.rs_close_project
+msgctxt "constantscode.rs_close_project"
+msgid "Close Project"
+msgstr "Tancar projecte"
+
+#: constantscode.rs_closing_prj
+msgid "Closing project"
+msgstr "Tancant projecte"
+
+#: constantscode.rs_complete_or_cancel
+msgid "Please complete it or cancel the form."
+msgstr "Sisplau, completa la informació o cancel·la."
+
+#: constantscode.rs_configure_ide
+msgctxt "constantscode.rs_configure_ide"
+msgid "Configure IDE"
+msgstr "Configurar IDE"
+
+#: constantscode.rs_config_chg_saved
+msgid "Configuration changed and saved."
+msgstr "Canvis en configuració gravats"
+
+#: constantscode.rs_created
+msgid "Created"
+msgstr "Creat"
+
+#: constantscode.rs_create_and_exit
+msgctxt "constantscode.rs_create_and_exit"
+msgid "Create project and Exit"
+msgstr "Crear projecte i sortir"
+
+#: constantscode.rs_create_compiler
+msgid "Create compiler"
+msgstr "Crear compilador"
+
+#: constantscode.rs_creating_class_dir
+msgid "Creating class directory."
+msgstr "Creant directori de fitxers .class"
+
+#: constantscode.rs_creating_class_files
+msgid "Creating class files..."
+msgstr "Creant fitxers .class"
+
+#: constantscode.rs_creating_compiler
+msgid "Creating compiler ..."
+msgstr "Creant compilador..."
+
+#: constantscode.rs_creating_java
+msgid "Creating new java file."
+msgstr "Creant nou fitxer .java"
+
+#: constantscode.rs_creating_java_dir
+msgid "Creating java directory."
+msgstr "Creant directoris de fitxers java"
+
+#: constantscode.rs_creating_lexer_code
+msgid "Creating lexer java code."
+msgstr "Generant el codi de l'analitzador lèxic."
+
+#: constantscode.rs_creating_parser_code
+msgid "Creating parser java code."
+msgstr "Generant el codi de l'analitzador sintàctic."
+
+#: constantscode.rs_creating_prj
+msgid "Creating project"
+msgstr "Creant projecte"
+
+#: constantscode.rs_creating_test_file
+msgid "Creating new test file."
+msgstr "Creant un nou fitxer de prova."
+
+#: constantscode.rs_cup_filename
+msgctxt "constantscode.rs_cup_filename"
+msgid "CUP source file name (.cup)"
+msgstr "Nom del fitxer CUP (.cup)"
+
+#: constantscode.rs_delete
+msgctxt "constantscode.rs_delete"
+msgid "Delete"
+msgstr "Esborrar"
+
+#: constantscode.rs_deleted
+msgid "deleted"
+msgstr "esborrat"
+
+#: constantscode.rs_deleting_class_files
+msgid "Deleting class files."
+msgstr "Esborrant fitxers .class"
+
+#: constantscode.rs_deleting_file
+msgid "Deleting file ..."
+msgstr "Esborrant fitxer..."
+
+#: constantscode.rs_deleting_java
+msgid "Deleting java files."
+msgstr "Esborrant fitxers .java"
+
+#: constantscode.rs_edit
+msgctxt "constantscode.rs_edit"
+msgid "Edit"
+msgstr "Editar"
+
+#: constantscode.rs_editing_project
+msgid "Editing project"
+msgstr "Editant projecte"
+
+#: constantscode.rs_edit_project
+msgid "Edit Project"
+msgstr "Editar projecte"
+
+#: constantscode.rs_error_create_file
+msgid "Error creating file"
+msgstr "Error en crear el fitxer"
+
+#: constantscode.rs_error_creating_classes
+msgid "Error creating class files."
+msgstr "Error en generar els fitxers .class"
+
+#: constantscode.rs_error_creating_lexer
+msgid "Error creating lexer."
+msgstr "Error creant l'analitzador lèxic"
+
+#: constantscode.rs_executable
+msgctxt "constantscode.rs_executable"
+msgid "Executable"
+msgstr "Executable"
+
+#: constantscode.rs_execute
+msgctxt "constantscode.rs_execute"
+msgid "Execute"
+msgstr "Executar"
+
+#: constantscode.rs_executing
+msgid "Executing..."
+msgstr "Executant..."
+
+#: constantscode.rs_exit
+msgctxt "constantscode.rs_exit"
+msgid "Exit"
+msgstr "Sortir"
+
+#: constantscode.rs_exit_no_save
+msgctxt "constantscode.rs_exit_no_save"
+msgid "Exit without save"
+msgstr "Sortir sense gravar"
+
+#: constantscode.rs_file_is_in_dir
+msgid "Selected file is in project, yet!!"
+msgstr "El fitxer seleccionat ja està al projecte."
+
+#: constantscode.rs_file_is_open_yet
+msgid "File is already open"
+msgstr "El fitxer ja està obert."
+
+#: constantscode.rs_file_menu
+msgctxt "constantscode.rs_file_menu"
+msgid "&File"
+msgstr "&Fitxer"
+
+#: constantscode.rs_file_not_exists
+msgid "File doesn't exist."
+msgstr "El fitxer no existeix."
+
+#: constantscode.rs_find
+msgid "Find"
+msgstr "Cercar"
+
+#: constantscode.rs_ide_hello
+msgid "Wellcome"
+msgstr "Benvingut"
+
+#: constantscode.rs_ide_loaded
+msgid "IDE configuration loaded."
+msgstr "Configuració de l'IDE carregat."
+
+#: constantscode.rs_ide_ready
+msgid "IDE ready..."
+msgstr "IDE preparat."
+
+#: constantscode.rs_ignore_testfile_ext
+msgid "On running, ignore test file extension"
+msgstr "En executar, passar el fitxer de prova sense extensió"
+
+#: constantscode.rs_info_needed
+msgid "All requested information must be provided."
+msgstr "Has d'informar totes les dades que es demanen."
+
+#: constantscode.rs_info_rename_actions
+msgid "Parser actions class will be renamed as parser_actions"
+msgstr "El fitxer d'accions sintàctiques s'anomenarà parser_actions"
+
+#: constantscode.rs_invalid_file
+msgid "Invalid file selected."
+msgstr "El fitxer seleccionat no es vàlid"
+
+#: constantscode.rs_java_added
+msgid "Java file added to project."
+msgstr "Fitxer .java afegit al projecte."
+
+#: constantscode.rs_java_file_dup
+msgid "Java file selected is in project resources, yet!"
+msgstr "El fitxer seleccionat ja està al projecte."
+
+#: constantscode.rs_java_no_copy
+msgid "Unable to copy java file "
+msgstr "Error. Ha estat impossible de gravar el fitxer"
+
+#: constantscode.rs_jlex_filename
+msgctxt "constantscode.rs_jlex_filename"
+msgid "JLex source file name (.lex)"
+msgstr "Nom del fitxer JLex (.lex)"
+
+#: constantscode.rs_lexer_created
+msgid "Lexer Created"
+msgstr "Creat l'analitzador lèxic."
+
+#: constantscode.rs_lexer_renamed
+msgid "Renamed file Lexer.java"
+msgstr "Reanomenat el fitxer lexer.java"
+
+#: constantscode.rs_menu_loaded
+msgid "IDE menus repainted."
+msgstr "Menús carregats."
+
+#: constantscode.rs_msg_confirm_close_project
+msgid "Close project?"
+msgstr "Tancar el projecte?"
+
+#: constantscode.rs_msg_confirm_exit
+msgid "Close Cuplexide?"
+msgstr "Tancar Cuplexide?"
+
+#: constantscode.rs_msg_confirm_save
+msgid "Save change to file?"
+msgstr "Guardar els canvis del fitxer?"
+
+#: constantscode.rs_msg_confirm_save_project
+msgid "Save change to project?"
+msgstr "Guardar els canvis del projecte?"
+
+#: constantscode.rs_msg_request_config_ide
+msgid "Complete IDE configuration, please."
+msgstr "Sisplau, completa la configuració de l'IDE"
+
+#: constantscode.rs_msg_title
+msgctxt "constantscode.rs_msg_title"
+msgid "Cuplexide"
+msgstr "Cuplexide"
+
+#: constantscode.rs_new_empty_project
+msgid "New Empty Project"
+msgstr "Nou projecte buit"
+
+#: constantscode.rs_new_java_file
+msgctxt "constantscode.rs_new_java_file"
+msgid "New java file"
+msgstr "Nou fitxer java"
+
+#: constantscode.rs_new_java_file_name
+msgid "java file to create:"
+msgstr "Nom del fitxer java a crear:"
+
+#: constantscode.rs_new_project
+msgctxt "constantscode.rs_new_project"
+msgid "New Project"
+msgstr "Nou projecte"
+
+#: constantscode.rs_new_test_file
+msgctxt "constantscode.rs_new_test_file"
+msgid "New test file"
+msgstr "Nou fitxer de prova"
+
+#: constantscode.rs_not_defined
+msgid "Not defined."
+msgstr "No definit."
+
+#: constantscode.rs_not_in_classpath
+msgid " not found or not accessible via the path/classpath. Check the input or the system environment."
+msgstr " no trobal o no accessible amb el path/classpath. Revisa la dada o l'entorn del sistema"
+
+#: constantscode.rs_no_class_files
+msgid "Not class files found. Compile your project."
+msgstr "No hi ha cap fitxer .class. Compila el projecte per crearlos."
+
+#: constantscode.rs_no_test_files
+msgid "Not test files found. Load a test file to run."
+msgstr "No hi ha fitxers de prova. Carrega un fitxer per provar-lo."
+
+#: constantscode.rs_open_project
+msgctxt "constantscode.rs_open_project"
+msgid "Open Project"
+msgstr "Obrir projecte"
+
+#: constantscode.rs_output
+msgctxt "constantscode.rs_output"
+msgid "Output"
+msgstr "Sortida"
+
+#: constantscode.rs_parameters
+msgctxt "constantscode.rs_parameters"
+msgid "Parameters"
+msgstr "Paràmetres"
+
+#: constantscode.rs_project_closed
+msgid "Project closed"
+msgstr "Projecte tancat"
+
+#: constantscode.rs_project_created
+msgid "Project created"
+msgstr "Creat projecte"
+
+#: constantscode.rs_project_exists
+msgid "A project with the specified name already exists."
+msgstr "Ja hi ha un projecte amb el nom seleccionat."
+
+#: constantscode.rs_project_menu
+msgctxt "constantscode.rs_project_menu"
+msgid "&Project"
+msgstr "&Projecte"
+
+#: constantscode.rs_project_name
+msgctxt "constantscode.rs_project_name"
+msgid "Project Name"
+msgstr "Nom del projecte"
+
+#: constantscode.rs_project_opened
+msgid "Project opened"
+msgstr "Projecte obert"
+
+#: constantscode.rs_project_root
+msgctxt "constantscode.rs_project_root"
+msgid "This project root path"
+msgstr "Directori arrel del projecte"
+
+#: constantscode.rs_project_type
+msgctxt "constantscode.rs_project_type"
+msgid "Project Type"
+msgstr "Tipus de projecte"
+
+#: constantscode.rs_project_validated
+msgid "Project data validated"
+msgstr "Dades de projecte validades"
+
+#: constantscode.rs_recent_prj_opened
+msgid "Recent project opened "
+msgstr "Projecte recent obert: "
+
+#: constantscode.rs_redo
+msgctxt "constantscode.rs_redo"
+msgid "ReDo"
+msgstr "Refer"
+
+#: constantscode.rs_rename_lexer
+msgctxt "constantscode.rs_rename_lexer"
+msgid "Rename lexer"
+msgstr "Reanomenar el lexer"
+
+#: constantscode.rs_rename_lexer_to
+msgid "Rename lexer to "
+msgstr "Canviar el nom del lexer per "
+
+#: constantscode.rs_rename_parser_actions
+msgctxt "constantscode.rs_rename_parser_actions"
+msgid "Rename parser actions file"
+msgstr "Reanomenar el fitxer d'accions sintàctiques"
+
+#: constantscode.rs_reopen_project
+msgid "Reopen Project"
+msgstr "Reobrir projecte"
+
+#: constantscode.rs_replace
+msgctxt "constantscode.rs_replace"
+msgid "Replace"
+msgstr "Substituir"
+
+#: constantscode.rs_replace_all
+msgctxt "constantscode.rs_replace_all"
+msgid "Replace all"
+msgstr "Substituir tots"
+
+#: constantscode.rs_report_project
+msgctxt "constantscode.rs_report_project"
+msgid "Report project data"
+msgstr "Mostrar dades del projecte"
+
+#: constantscode.rs_save
+msgctxt "constantscode.rs_save"
+msgid "Save"
+msgstr "Guardar"
+
+#: constantscode.rs_save_and_exit
+msgctxt "constantscode.rs_save_and_exit"
+msgid "Save and Exit"
+msgstr "Gravar i sortir"
+
+#: constantscode.rs_search
+msgctxt "constantscode.rs_search"
+msgid "Search"
+msgstr "Cercar"
+
+#: constantscode.rs_selecting_java_files
+msgid "Selecting java files to add."
+msgstr "Seleccionant fitxer java a afegir"
+
+#: constantscode.rs_selecting_project
+msgid "Selecting saved project"
+msgstr "Seleccionant projecte"
+
+#: constantscode.rs_selecting_source_file
+msgid "Selecting resource file to add."
+msgstr "Seleccionant fitxer de recurs a afegir"
+
+#: constantscode.rs_selecting_test_files
+msgid "Selecting test files to add."
+msgstr "Seleccionant fitxer de prova a afegir"
+
+#: constantscode.rs_select_continue
+msgctxt "constantscode.rs_select_continue"
+msgid "Select and continue"
+msgstr "Seleccionar"
+
+#: constantscode.rs_select_cup
+msgid "Select CUP class file: parser.class"
+msgstr "Seleccionar el fitxer parser.class"
+
+#: constantscode.rs_select_javac
+msgid "Select javac exe file: javac.exe"
+msgstr "Seleccionar el fitxer javac.exe"
+
+#: constantscode.rs_select_java_class
+msgid "Select java exe file: java.class"
+msgstr "Seleccionar el fitxer java.class"
+
+#: constantscode.rs_select_java_file
+msgid "Select java file"
+msgstr "Seleccionar un fitxer java"
+
+#: constantscode.rs_select_jlex_main
+msgid "Select JLex class file: Main.class"
+msgstr "Seleccionar el fitxer JLex Main.class"
+
+#: constantscode.rs_select_prj_root
+msgid "Select the projects root directory"
+msgstr "Selecciona el directori arrel dels projectes"
+
+#: constantscode.rs_select_project_file
+msgid "Select project file"
+msgstr "Selecciona l'arxiu de projecte a obrir"
+
+#: constantscode.rs_select_resource_file
+msgid "Select resource file"
+msgstr "Seleccionar un fitxer recurs"
+
+#: constantscode.rs_select_test_file
+msgid "Select test file"
+msgstr "Seleccionar un fitxer de prova"
+
+#: constantscode.rs_test
+msgctxt "constantscode.rs_test"
+msgid "Test"
+msgstr "Provar"
+
+#: constantscode.rs_testing_compiler
+msgid "Testing compiler."
+msgstr "Provant el compilador."
+
+#: constantscode.rs_test_file
+msgctxt "constantscode.rs_test_file"
+msgid "Test file"
+msgstr "Fitxer a provar"
+
+#: constantscode.rs_test_file_dup
+msgid "Test file selected is in project resources, yet!"
+msgstr "El fitxer seleccionat ja està en el projecte."
+
+#: constantscode.rs_test_finished
+msgid "Test finished"
+msgstr "Prova finalitzada."
+
+#: constantscode.rs_text_found
+msgid "Found"
+msgstr "Trobat"
+
+#: constantscode.rs_text_not_found
+msgid "Text not found"
+msgstr "Text no trobat"
+
+#: constantscode.rs_text_to_find
+msgid "Text to find:"
+msgstr "Text a cercar:"
+
+#: constantscode.rs_title_config_ide
+msgid "Cuplexide Configuration"
+msgstr "Configuració de Cuplexide"
+
+#: constantscode.rs_title_config_prj
+msgid "Project Configuration"
+msgstr "Configuració del projecte"
+
+#: constantscode.rs_title_new_prj
+msgid "New Cuplexide Project"
+msgstr "Nou projecte Cuplexide"
+
+#: constantscode.rs_tools_menu
+msgctxt "constantscode.rs_tools_menu"
+msgid "&Tools"
+msgstr "&Eines"
+
+#: constantscode.rs_unable_copy_file
+msgid "Unable to copy file "
+msgstr "Ha estat impossible de copiar el fitxer"
+
+#: constantscode.rs_unable_create_dir
+msgid "Unable to create directory"
+msgstr "Ha estat impossible de crear el directori"
+
+#: constantscode.rs_undo
+msgctxt "constantscode.rs_undo"
+msgid "UnDo"
+msgstr "Desfer"
+
+#: constantscode.rs_view_doc
+msgid "View document"
+msgstr "Visualitzar"
+
+#: constantscode.rs_you
+msgctxt "constantscode.rs_you"
+msgid "You"
+msgstr "Tu"
+
+#: constantscode.rs_your_cup_path
+msgctxt "constantscode.rs_your_cup_path"
+msgid "CUP path"
+msgstr "Directori de CUP"
+
+#: constantscode.rs_your_domain
+msgctxt "constantscode.rs_your_domain"
+msgid "Your domain"
+msgstr "El teu domini"
+
+#: constantscode.rs_your_javac_path
+msgctxt "constantscode.rs_your_javac_path"
+msgid "Javac path"
+msgstr "Directori de Javac"
+
+#: constantscode.rs_your_javahome
+msgctxt "constantscode.rs_your_javahome"
+msgid "Your system %JAVA_HOME%"
+msgstr "El %JAVA_HOME% del teu sistema"
+
+#: constantscode.rs_your_java_path
+msgctxt "constantscode.rs_your_java_path"
+msgid "Java path"
+msgstr "Directori de java"
+
+#: constantscode.rs_your_jlex_path
+msgctxt "constantscode.rs_your_jlex_path"
+msgid "JLex path"
+msgstr "Directori de JLex"
+
+#: constantscode.rs_your_language
+msgid "Your language"
+msgstr "El teu idioma"
+
+#: constantscode.rs_your_name
+msgid "Your name"
+msgstr "El teu nom"
+
+#: constantscode.rs_your_root
+msgctxt "constantscode.rs_your_root"
+msgid "Your projects root path"
+msgstr "El directori arrel dels projectes"
+
+#: constantscode.test_files
+msgctxt "constantscode.test_files"
+msgid "Test Files"
+msgstr "Fitxers de prova"
+
+#: constantscode.user_files
+msgid "User Files"
+msgstr "Fitxers java d'usuari"
+
+#: constantscode.yes
+msgid "Yes"
+msgstr "Si"

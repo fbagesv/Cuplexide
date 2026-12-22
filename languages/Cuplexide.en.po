@@ -1,0 +1,675 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8"
+
+#: constantscode.app_description
+msgid ""
+"A simple IDE for generating compilers\n"
+"using JLex and CUP"
+msgstr ""
+"A simple IDE for generating compilers\n"
+"using JLex and CUP"
+
+#: constantscode.class_files
+msgid "Class files"
+msgstr "Class files"
+
+#: constantscode.compiler_files
+msgid "Compiler Files"
+msgstr "Compiler Files"
+
+#: constantscode.java_files
+msgid "java Files"
+msgstr "java Files"
+
+#: constantscode.jlex_and_cup_files
+msgid "JLex & CUP Files"
+msgstr "JLex & CUP Files"
+
+#: constantscode.resources
+msgid "Resources"
+msgstr "Resources"
+
+#: constantscode.rs_about_menu
+msgctxt "constantscode.rs_about_menu"
+msgid "&About"
+msgstr "&About"
+
+#: constantscode.rs_added_to_prj
+msgid ": added to project."
+msgstr ": added to project."
+
+#: constantscode.rs_add_java_file
+msgctxt "constantscode.rs_add_java_file"
+msgid "Add java file"
+msgstr "Add java file"
+
+#: constantscode.rs_add_resource
+msgctxt "constantscode.rs_add_resource"
+msgid "Add Resource"
+msgstr "Add Resource"
+
+#: constantscode.rs_add_test_file
+msgctxt "constantscode.rs_add_test_file"
+msgid "Add test file"
+msgstr "Add test file"
+
+#: constantscode.rs_ask_create_compiler
+msgid "Create compiler?"
+msgstr "Create compiler?"
+
+#: constantscode.rs_cancel
+msgctxt "constantscode.rs_cancel"
+msgid "Cancel"
+msgstr "Cancel"
+
+#: constantscode.rs_cancelled_by_user
+msgid "Cancelled by user"
+msgstr "Cancelled by user"
+
+#: constantscode.rs_cant_open_res
+msgid "The file can't be opened. Test the associated aplication."
+msgstr "The file can't be opened. Test the associated aplication."
+
+#: constantscode.rs_change_name
+msgid "Change the name or open it using the \"Open Project\" menu."
+msgstr "Change the name or open it using the \"Open Project\" menu."
+
+#: constantscode.rs_class_file
+msgctxt "constantscode.rs_class_file"
+msgid "Class file"
+msgstr "Class file"
+
+#: constantscode.rs_class_files_created
+msgid "Class files created"
+msgstr "Class files created"
+
+#: constantscode.rs_close
+msgctxt "constantscode.rs_close"
+msgid "Close"
+msgstr "Close"
+
+#: constantscode.rs_close_project
+msgctxt "constantscode.rs_close_project"
+msgid "Close Project"
+msgstr "Close Project"
+
+#: constantscode.rs_closing_prj
+msgid "Closing project"
+msgstr "Closing project"
+
+#: constantscode.rs_complete_or_cancel
+msgid "Please complete it or cancel the form."
+msgstr "Please complete it or cancel the form."
+
+#: constantscode.rs_configure_ide
+msgctxt "constantscode.rs_configure_ide"
+msgid "Configure IDE"
+msgstr "Configure IDE"
+
+#: constantscode.rs_config_chg_saved
+msgid "Configuration changed and saved."
+msgstr "Configuration changed and saved."
+
+#: constantscode.rs_created
+msgid "Created"
+msgstr "Created"
+
+#: constantscode.rs_create_and_exit
+msgctxt "constantscode.rs_create_and_exit"
+msgid "Create project and Exit"
+msgstr "Create project and Exit"
+
+#: constantscode.rs_create_compiler
+msgid "Create compiler"
+msgstr "Create compiler"
+
+#: constantscode.rs_creating_class_dir
+msgid "Creating class directory."
+msgstr "Creating class directory."
+
+#: constantscode.rs_creating_class_files
+msgid "Creating class files..."
+msgstr "Creating class files..."
+
+#: constantscode.rs_creating_compiler
+msgid "Creating compiler ..."
+msgstr "Creating compiler ..."
+
+#: constantscode.rs_creating_java
+msgid "Creating new java file."
+msgstr "Creating new java file."
+
+#: constantscode.rs_creating_java_dir
+msgid "Creating java directory."
+msgstr "Creating java directory."
+
+#: constantscode.rs_creating_lexer_code
+msgid "Creating lexer java code."
+msgstr "Creating lexer java code."
+
+#: constantscode.rs_creating_parser_code
+msgid "Creating parser java code."
+msgstr "Creating parser java code."
+
+#: constantscode.rs_creating_prj
+msgid "Creating project"
+msgstr "Creating project"
+
+#: constantscode.rs_creating_test_file
+msgid "Creating new test file."
+msgstr "Creating new test file."
+
+#: constantscode.rs_cup_filename
+msgctxt "constantscode.rs_cup_filename"
+msgid "CUP source file name (.cup)"
+msgstr "CUP source file name (.cup)"
+
+#: constantscode.rs_delete
+msgctxt "constantscode.rs_delete"
+msgid "Delete"
+msgstr "Delete"
+
+#: constantscode.rs_deleted
+msgid "deleted"
+msgstr "deleted"
+
+#: constantscode.rs_deleting_class_files
+msgid "Deleting class files."
+msgstr "Deleting class files."
+
+#: constantscode.rs_deleting_file
+msgid "Deleting file ..."
+msgstr "Deleting file ..."
+
+#: constantscode.rs_deleting_java
+msgid "Deleting java files."
+msgstr "Deleting java files."
+
+#: constantscode.rs_edit
+msgctxt "constantscode.rs_edit"
+msgid "Edit"
+msgstr "Edit"
+
+#: constantscode.rs_editing_project
+msgid "Editing project"
+msgstr "Editing project"
+
+#: constantscode.rs_edit_project
+msgid "Edit Project"
+msgstr "Edit Project"
+
+#: constantscode.rs_error_create_file
+msgid "Error creating file"
+msgstr "Error creating file"
+
+#: constantscode.rs_error_creating_classes
+msgid "Error creating class files."
+msgstr "Error creating class files."
+
+#: constantscode.rs_error_creating_lexer
+msgid "Error creating lexer."
+msgstr "Error creating lexer."
+
+#: constantscode.rs_executable
+msgctxt "constantscode.rs_executable"
+msgid "Executable"
+msgstr "Executable"
+
+#: constantscode.rs_execute
+msgctxt "constantscode.rs_execute"
+msgid "Execute"
+msgstr "Execute"
+
+#: constantscode.rs_executing
+msgid "Executing..."
+msgstr "Executing..."
+
+#: constantscode.rs_exit
+msgctxt "constantscode.rs_exit"
+msgid "Exit"
+msgstr "Exit"
+
+#: constantscode.rs_exit_no_save
+msgctxt "constantscode.rs_exit_no_save"
+msgid "Exit without save"
+msgstr "Exit without save"
+
+#: constantscode.rs_file_is_in_dir
+msgid "Selected file is in project, yet!!"
+msgstr "Selected file is in project, yet!!"
+
+#: constantscode.rs_file_is_open_yet
+msgid "File is already open"
+msgstr "File is already open"
+
+#: constantscode.rs_file_menu
+msgctxt "constantscode.rs_file_menu"
+msgid "&File"
+msgstr "&File"
+
+#: constantscode.rs_file_not_exists
+msgid "File doesn't exist."
+msgstr "File doesn't exist."
+
+#: constantscode.rs_find
+msgid "Find"
+msgstr "Find"
+
+#: constantscode.rs_ide_hello
+msgid "Wellcome"
+msgstr "Wellcome"
+
+#: constantscode.rs_ide_loaded
+msgid "IDE configuration loaded."
+msgstr "IDE configuration loaded."
+
+#: constantscode.rs_ide_ready
+msgid "IDE ready..."
+msgstr "IDE ready..."
+
+#: constantscode.rs_ignore_testfile_ext
+msgid "On running, ignore test file extension"
+msgstr "On running, ignore test file extension\""
+
+#: constantscode.rs_info_needed
+msgid "All requested information must be provided."
+msgstr "All requested information must be provided."
+
+#: constantscode.rs_info_rename_actions
+msgid "Parser actions class will be renamed as parser_actions"
+msgstr "Parser actions class will be renamed as parser_actions"
+
+#: constantscode.rs_invalid_file
+msgid "Invalid file selected."
+msgstr "Invalid file selected."
+
+#: constantscode.rs_java_added
+msgid "Java file added to project."
+msgstr "Java file added to project."
+
+#: constantscode.rs_java_file_dup
+msgid "Java file selected is in project resources, yet!"
+msgstr "Java file selected is in project resources, yet!"
+
+#: constantscode.rs_java_no_copy
+msgid "Unable to copy java file "
+msgstr "Unable to copy java file "
+
+#: constantscode.rs_jlex_filename
+msgctxt "constantscode.rs_jlex_filename"
+msgid "JLex source file name (.lex)"
+msgstr "JLex source file name (.lex)"
+
+#: constantscode.rs_lexer_created
+msgid "Lexer Created"
+msgstr "Lexer Created"
+
+#: constantscode.rs_lexer_renamed
+msgid "Renamed file Lexer.java"
+msgstr "Renamed file Lexer.java"
+
+#: constantscode.rs_menu_loaded
+msgid "IDE menus repainted."
+msgstr "IDE menus repainted."
+
+#: constantscode.rs_msg_confirm_close_project
+msgid "Close project?"
+msgstr "Close project?"
+
+#: constantscode.rs_msg_confirm_exit
+msgid "Close Cuplexide?"
+msgstr "Close Cuplexide?"
+
+#: constantscode.rs_msg_confirm_save
+msgid "Save change to file?"
+msgstr "Save change to file?"
+
+#: constantscode.rs_msg_confirm_save_project
+msgid "Save change to project?"
+msgstr "Save change to project?"
+
+#: constantscode.rs_msg_request_config_ide
+msgid "Complete IDE configuration, please."
+msgstr "Complete IDE configuration, please."
+
+#: constantscode.rs_msg_title
+msgctxt "constantscode.rs_msg_title"
+msgid "Cuplexide"
+msgstr "Cuplexide"
+
+#: constantscode.rs_new_empty_project
+msgid "New Empty Project"
+msgstr "New Empty Project"
+
+#: constantscode.rs_new_java_file
+msgctxt "constantscode.rs_new_java_file"
+msgid "New java file"
+msgstr "New java file"
+
+#: constantscode.rs_new_java_file_name
+msgid "java file to create:"
+msgstr "java file to create:"
+
+#: constantscode.rs_new_project
+msgctxt "constantscode.rs_new_project"
+msgid "New Project"
+msgstr "New Project"
+
+#: constantscode.rs_new_test_file
+msgctxt "constantscode.rs_new_test_file"
+msgid "New test file"
+msgstr "New test file"
+
+#: constantscode.rs_not_defined
+msgid "Not defined."
+msgstr "Not defined."
+
+#: constantscode.rs_not_in_classpath
+msgid " not found or not accessible via the path/classpath. Check the input or the system environment."
+msgstr " not found or not accessible via the path/classpath. Check the input or the system environment."
+
+#: constantscode.rs_no_class_files
+msgid "Not class files found. Compile your project."
+msgstr "Not class files found. Compile your project."
+
+#: constantscode.rs_no_test_files
+msgid "Not test files found. Load a test file to run."
+msgstr "Not test files found. Load a test file to run."
+
+#: constantscode.rs_open_project
+msgctxt "constantscode.rs_open_project"
+msgid "Open Project"
+msgstr "Open Project"
+
+#: constantscode.rs_output
+msgctxt "constantscode.rs_output"
+msgid "Output"
+msgstr "Output"
+
+#: constantscode.rs_parameters
+msgctxt "constantscode.rs_parameters"
+msgid "Parameters"
+msgstr "Parameters"
+
+#: constantscode.rs_project_closed
+msgid "Project closed"
+msgstr "Project closed"
+
+#: constantscode.rs_project_created
+msgid "Project created"
+msgstr "Project created"
+
+#: constantscode.rs_project_exists
+msgid "A project with the specified name already exists."
+msgstr "A project with the specified name already exists."
+
+#: constantscode.rs_project_menu
+msgctxt "constantscode.rs_project_menu"
+msgid "&Project"
+msgstr "&Project"
+
+#: constantscode.rs_project_name
+msgctxt "constantscode.rs_project_name"
+msgid "Project Name"
+msgstr "Project Name"
+
+#: constantscode.rs_project_opened
+msgid "Project opened"
+msgstr "Project opened"
+
+#: constantscode.rs_project_root
+msgctxt "constantscode.rs_project_root"
+msgid "This project root path"
+msgstr "This project root path"
+
+#: constantscode.rs_project_type
+msgctxt "constantscode.rs_project_type"
+msgid "Project Type"
+msgstr "Project Type"
+
+#: constantscode.rs_project_validated
+msgid "Project data validated"
+msgstr "Project data validated"
+
+#: constantscode.rs_recent_prj_opened
+msgid "Recent project opened "
+msgstr "Recent project opened "
+
+#: constantscode.rs_redo
+msgctxt "constantscode.rs_redo"
+msgid "ReDo"
+msgstr "ReDo"
+
+#: constantscode.rs_rename_lexer
+msgctxt "constantscode.rs_rename_lexer"
+msgid "Rename lexer"
+msgstr "Rename lexer"
+
+#: constantscode.rs_rename_lexer_to
+msgid "Rename lexer to "
+msgstr "Rename lexer to "
+
+#: constantscode.rs_rename_parser_actions
+msgctxt "constantscode.rs_rename_parser_actions"
+msgid "Rename parser actions file"
+msgstr "Rename parser actions file"
+
+#: constantscode.rs_reopen_project
+msgid "Reopen Project"
+msgstr "Reopen Project"
+
+#: constantscode.rs_replace
+msgctxt "constantscode.rs_replace"
+msgid "Replace"
+msgstr "Replace"
+
+#: constantscode.rs_replace_all
+msgctxt "constantscode.rs_replace_all"
+msgid "Replace all"
+msgstr "Replace all"
+
+#: constantscode.rs_report_project
+msgctxt "constantscode.rs_report_project"
+msgid "Report project data"
+msgstr "Report project data"
+
+#: constantscode.rs_save
+msgctxt "constantscode.rs_save"
+msgid "Save"
+msgstr "Save"
+
+#: constantscode.rs_save_and_exit
+msgctxt "constantscode.rs_save_and_exit"
+msgid "Save and Exit"
+msgstr "Save and Exit"
+
+#: constantscode.rs_search
+msgctxt "constantscode.rs_search"
+msgid "Search"
+msgstr "Search"
+
+#: constantscode.rs_selecting_java_files
+msgid "Selecting java files to add."
+msgstr "Selecting java files to add."
+
+#: constantscode.rs_selecting_project
+msgid "Selecting saved project"
+msgstr "Selecting saved project"
+
+#: constantscode.rs_selecting_source_file
+msgid "Selecting resource file to add."
+msgstr "Selecting resource file to add."
+
+#: constantscode.rs_selecting_test_files
+msgid "Selecting test files to add."
+msgstr "Selecting test files to add."
+
+#: constantscode.rs_select_continue
+msgctxt "constantscode.rs_select_continue"
+msgid "Select and continue"
+msgstr "Select and continue"
+
+#: constantscode.rs_select_cup
+msgid "Select CUP class file: parser.class"
+msgstr "Select CUP class file: parser.class"
+
+#: constantscode.rs_select_javac
+msgid "Select javac exe file: javac.exe"
+msgstr "Select javac exe file: javac.exe"
+
+#: constantscode.rs_select_java_class
+msgid "Select java exe file: java.class"
+msgstr "Select java exe file: java.class"
+
+#: constantscode.rs_select_java_file
+msgid "Select java file"
+msgstr "Select java file"
+
+#: constantscode.rs_select_jlex_main
+msgid "Select JLex class file: Main.class"
+msgstr "Select JLex class file: Main.class"
+
+#: constantscode.rs_select_prj_root
+msgid "Select the projects root directory"
+msgstr "Select the projects root directory"
+
+#: constantscode.rs_select_project_file
+msgid "Select project file"
+msgstr "Select project file"
+
+#: constantscode.rs_select_resource_file
+msgid "Select resource file"
+msgstr "Select resource file"
+
+#: constantscode.rs_select_test_file
+msgid "Select test file"
+msgstr "Select test file"
+
+#: constantscode.rs_test
+msgctxt "constantscode.rs_test"
+msgid "Test"
+msgstr "Test"
+
+#: constantscode.rs_testing_compiler
+msgid "Testing compiler."
+msgstr "Testing compiler."
+
+#: constantscode.rs_test_file
+msgctxt "constantscode.rs_test_file"
+msgid "Test file"
+msgstr "Test file"
+
+#: constantscode.rs_test_file_dup
+msgid "Test file selected is in project resources, yet!"
+msgstr "Test file selected is in project resources, yet!"
+
+#: constantscode.rs_test_finished
+msgid "Test finished"
+msgstr "Test finished"
+
+#: constantscode.rs_text_found
+msgid "Found"
+msgstr "Found"
+
+#: constantscode.rs_text_not_found
+msgid "Text not found"
+msgstr "Text not found"
+
+#: constantscode.rs_text_to_find
+msgid "Text to find:"
+msgstr "Text to find:"
+
+#: constantscode.rs_title_config_ide
+msgid "Cuplexide Configuration"
+msgstr "Cuplexide Configuration"
+
+#: constantscode.rs_title_config_prj
+msgid "Project Configuration"
+msgstr "Project Configuration"
+
+#: constantscode.rs_title_new_prj
+msgid "New Cuplexide Project"
+msgstr "New Cuplexide Project"
+
+#: constantscode.rs_tools_menu
+msgctxt "constantscode.rs_tools_menu"
+msgid "&Tools"
+msgstr "&Tools"
+
+#: constantscode.rs_unable_copy_file
+msgid "Unable to copy file "
+msgstr "Unable to copy file "
+
+#: constantscode.rs_unable_create_dir
+msgid "Unable to create directory"
+msgstr "Unable to create directory"
+
+#: constantscode.rs_undo
+msgctxt "constantscode.rs_undo"
+msgid "UnDo"
+msgstr "UnDo"
+
+#: constantscode.rs_view_doc
+msgid "View document"
+msgstr "View document"
+
+#: constantscode.rs_you
+msgctxt "constantscode.rs_you"
+msgid "You"
+msgstr "You"
+
+#: constantscode.rs_your_cup_path
+msgctxt "constantscode.rs_your_cup_path"
+msgid "CUP path"
+msgstr "CUP path"
+
+#: constantscode.rs_your_domain
+msgctxt "constantscode.rs_your_domain"
+msgid "Your domain"
+msgstr "Your domain"
+
+#: constantscode.rs_your_javac_path
+msgctxt "constantscode.rs_your_javac_path"
+msgid "Javac path"
+msgstr "Javac path"
+
+#: constantscode.rs_your_javahome
+msgctxt "constantscode.rs_your_javahome"
+msgid "Your system %JAVA_HOME%"
+msgstr "Your system %JAVA_HOME%"
+
+#: constantscode.rs_your_java_path
+msgctxt "constantscode.rs_your_java_path"
+msgid "Java path"
+msgstr "Java path"
+
+#: constantscode.rs_your_jlex_path
+msgctxt "constantscode.rs_your_jlex_path"
+msgid "JLex path"
+msgstr "JLex path"
+
+#: constantscode.rs_your_language
+msgid "Your language"
+msgstr "Your language"
+
+#: constantscode.rs_your_name
+msgid "Your name"
+msgstr "Your name"
+
+#: constantscode.rs_your_root
+msgctxt "constantscode.rs_your_root"
+msgid "Your projects root path"
+msgstr "Your projects root path"
+
+#: constantscode.test_files
+msgctxt "constantscode.test_files"
+msgid "Test Files"
+msgstr "Test Files"
+
+#: constantscode.user_files
+msgid "User Files"
+msgstr "User Files"
+
+#: constantscode.yes
+msgid "Yes"
+msgstr "Yes"

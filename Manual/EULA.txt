@@ -1,0 +1,52 @@
+
+-----------------------------------------------------------------------------------------
+Avís legal – Sense garanties
+-----------------------------------------------------------------------------------------
+
+Aquest programa es proporciona «tal com és» (*as is*), sense cap mena de garantia, 
+expressa o implícita, sobre el seu funcionament, fiabilitat, seguretat o adequació 
+a una finalitat determinada.
+
+L'autor no garanteix que el programari estigui lliure d'errors ni que funcioni de 
+manera ininterrompuda.
+
+En la mesura que ho permeti la legislació aplicable, l'autor no es fa responsable 
+dels danys, pèrdues de dades o altres perjudicis derivats de l'ús o de la impossi-
+bilitat d'utilitzar aquest programa.
+
+L'usuari utilitza aquest programari sota la seva pròpia responsabilitat.
+
+-----------------------------------------------------------------------------------------
+Legal Notice – No Warranty
+-----------------------------------------------------------------------------------------
+
+This software is provided “as is,” without any warranty, express or implied, regarding
+its operation, reliability, security, or fitness for a particular purpose.
+
+The author does not guarantee that the software is free of errors or that it will 
+operate uninterrupted.
+
+To the extent permitted by applicable law, the author shall not be liable for any 
+damages, data loss, or other losses arising from the use of, or inability to use, 
+this software.
+
+Users use this software at their own risk.
+
+-----------------------------------------------------------------------------------------
+Aviso legal – Sin garantías
+-----------------------------------------------------------------------------------------
+
+Este software se proporciona «tal cual» (as is), sin garantía alguna, expresa o 
+implícita, sobre su funcionamiento, fiabilidad, seguridad o idoneidad para un fin 
+determinado.
+
+El autor no garantiza que el software esté libre de errores ni que funcione de manera 
+ininterrumpida.
+
+En la medida en que lo permita la legislación aplicable, el autor no se hace responsable 
+de los daños, pérdidas de datos u otros perjuicios derivados del uso o de la imposibilidad 
+de utilizar este programa.
+
+El usuario utiliza este software bajo su propia responsabilidad.
+
+-----------------------------------------------------------------------------------------

@@ -1,0 +1,74 @@
+import java_cup.runtime.*;
+import java.io.*;
+
+action code {:
+  private class myToken {
+
+    public String text;
+    public Integer value;
+
+    public myToken(String s, Integer v) {
+        this.text = s;
+        this.value = v;
+    }
+  }
+:}
+
+parser code {:
+
+  static FileInputStream FInStr = null;
+  static String fileName;
+
+  public static void main (String argv[]) throws Exception {
+    parser myParser;
+
+    if (argv.length != 1) {
+      System.out.println("Usage: \tjava parser filename");
+      return;   }
+    else {
+      fileName = argv[0];
+      try { FInStr = new FileInputStream(fileName);
+      } catch (FileNotFoundException e){
+	  System.out.println ("Error: File " + fileName + " not found.");
+	  return;  }
+      myParser = new parser(new Lexer(FInStr));
+      System.out.println ("\n\nParsing file: " + fileName + " ... ...");
+      myParser.parse();
+    }
+  }
+:}
+
+terminal 		 SUM, MINUS, TIMES, DIV;
+terminal 		 OPEN_PAREN, CLOSE_PAREN, ASSIGN;
+terminal       Integer	 INTEGER;
+
+non terminal             calcfile, equList;
+non terminal   myToken	 equ;
+
+precedence left SUM, MINUS;
+precedence left TIMES, DIV;
+
+calcfile ::=
+    equList
+  |
+  ;
+equList ::=
+    equ:e1  ASSIGN
+      {: System.out.println( e1.text + '=' +  String.valueOf(e1.value) ); :}
+  | equList equ:e1 ASSIGN               
+      {: System.out.println( e1.text + '=' +  String.valueOf(e1.value) ); :}
+  ;
+equ ::=
+    INTEGER:e1
+      {: RESULT  = new myToken(String.valueOf(e1), e1); :}
+  | equ:e1 SUM equ:e2       
+      {: RESULT  = new myToken(e1.text + '+' + e2.text, e1.value + e2.value); :}
+  | equ:e1 MINUS equ:e2      
+      {: RESULT  = new myToken(e1.text + '-' + e2.text, e1.value - e2.value); :}
+  | equ:e1 DIV equ:e2       
+      {: RESULT  = new myToken(e1.text + '/' + e2.text, e1.value / e2.value); :}
+  | equ:e1 TIMES equ:e2     
+      {: RESULT  = new myToken(e1.text + '*' + e2.text, e1.value * e2.value); :}
+  | OPEN_PAREN equ:e1 CLOSE_PAREN
+      {: RESULT  = new myToken('(' + e1.text + ')', e1.value); :}
+  ;

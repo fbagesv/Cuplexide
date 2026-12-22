@@ -1,0 +1,76 @@
+object FormSubstituir: TFormSubstituir
+  Left = 493
+  Height = 180
+  Top = 250
+  Width = 388
+  Caption = 'Cuplexide'
+  ClientHeight = 180
+  ClientWidth = 388
+  Position = poOwnerFormCenter
+  LCLVersion = '4.8.0.0'
+  OnCreate = FormCreate
+  object Label1: TLabel
+    Left = 16
+    Height = 15
+    Top = 31
+    Width = 38
+    Caption = 'Search:'
+  end
+  object EditCerca: TEdit
+    Left = 100
+    Height = 23
+    Top = 27
+    Width = 278
+    TabOrder = 0
+  end
+  object Label2: TLabel
+    Left = 16
+    Height = 15
+    Top = 68
+    Width = 44
+    Caption = 'Replace:'
+  end
+  object EditNou: TEdit
+    Left = 100
+    Height = 23
+    Top = 64
+    Width = 278
+    TabOrder = 1
+  end
+  object BtnReplaceAll: TBitBtn
+    Left = 192
+    Height = 30
+    Top = 128
+    Width = 95
+    Caption = 'Replace all'
+    TabOrder = 2
+    OnClick = BtnReplaceAllClick
+  end
+  object BtnExit: TBitBtn
+    Left = 285
+    Height = 30
+    Top = 128
+    Width = 85
+    Caption = 'Exit'
+    ModalResult = 2
+    TabOrder = 3
+  end
+  object BtnReplace: TBitBtn
+    Left = 99
+    Height = 30
+    Top = 128
+    Width = 95
+    Caption = 'Replace'
+    TabOrder = 4
+    OnClick = BtnReplaceClick
+  end
+  object BtnFind: TBitBtn
+    Left = 16
+    Height = 30
+    Top = 128
+    Width = 85
+    Caption = 'Find '
+    TabOrder = 5
+    OnClick = BtnFindClick
+  end
+end
